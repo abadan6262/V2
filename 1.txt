@@ -1,4 +1,3 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTY4ZTMyZi04MDE1LTRmMzctOTA4Mi03MGU4YjBiNTgwNDM@47.131.229.91:8443#🇸🇬[openproxylist.com] ss-SG 93ms SG [Amazon Technologies Inc]
 🇸🇦 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?&type=ws&headerType=none&host=platform128.halalkhor.info&path=%2Fplatform128#🇸🇦[openproxylist.com] vless-SA 168ms SA [Bedge CO Limited]
 🇳🇱 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?&security=tls&fp=edge&alpn=http%2F1.1&sni=baza221.wba-pn.ru&type=ws&headerType=none&path=%2F#🇳🇱[openproxylist.com] vless-NL 165ms NL [Timeweb, LLP]
 🇻🇳 vless://2144e802-a64f-4261-af53-41309fee1d99@221.133.21.135:8444?&security=tls&fp=chrome&sni=www.bing.com&type=ws&headerType=none&host=221.133.21.135&path=%2Ftk#🇻🇳[openproxylist.com] vless-VN 174ms VN [Sai gon Postel Corporation]
